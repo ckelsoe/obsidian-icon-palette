@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.5.4] - 2026-12-03
+
+### Added
+
+- 161 new icons: 135 from Devicon and 26 from Simple Icons. No icons were removed.
+
 ## [0.5.3] - 2026-11-13
 
 ### Fixed
