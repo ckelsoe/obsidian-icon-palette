@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.5.5] - 2026-12-07
+
+### Fixed
+
+- File and folder icons in the file explorer, and tag icons in the tags view, show again in Obsidian 1.16. Obsidian 1.16 wraps these views in an extra layer, and the plugin no longer found them. Thanks to Rolf Kleef for the report and the fix ([#63](https://github.com/ckelsoe/obsidian-icon-palette/issues/63)).
+
 ## [0.5.4] - 2026-12-03
 
 ### Added

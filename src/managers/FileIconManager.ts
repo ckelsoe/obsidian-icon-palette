@@ -72,7 +72,7 @@ export default class FileIconManager extends IconManager {
 
 		this.stopMutationObserver(this.containerEl);
 		this.containerEl = leaf.view.containerEl.find(
-			':scope > .nav-files-container > div',
+			'.nav-files-container > div',
 		);
 		this.setMutationsObserver(
 			this.containerEl,
