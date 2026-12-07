@@ -34,9 +34,7 @@ export default class TagIconManager extends IconManager {
 		if (leaf.getViewState().type !== 'tag') return;
 
 		this.stopMutationObserver(this.containerEl);
-		this.containerEl = leaf.view.containerEl.find(
-			':scope > .tag-container > div',
-		);
+		this.containerEl = leaf.view.containerEl.find('.tag-container > div');
 		this.setMutationsObserver(
 			this.containerEl,
 			{
