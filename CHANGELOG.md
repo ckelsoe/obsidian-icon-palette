@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.5.6] - 2026-12-07
+
+### Fixed
+
+- With the LYT Mode or Ukiyo theme in Obsidian 1.16, the file explorer keeps its side padding again, so items no longer touch the sidebar edge.
+
 ## [0.5.5] - 2026-12-07
 
 ### Fixed
