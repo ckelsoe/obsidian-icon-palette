@@ -724,7 +724,8 @@ body[data-theme="LYT Mode"] .workspace-leaf-content:is([data-type="file-explorer
 body[data-theme="LYT Mode"] .workspace-leaf-content:is([data-type="file-explorer"], [data-type="bookmarks"]) :not(.mod-collapsible) > .tree-item-inner {
 	margin-inline-start: var(--size-4-2);
 }
-body[data-theme="LYT Mode"] .workspace-leaf-content > :is(.nav-files-container, .view-content).node-insert-event {
+body[data-theme="LYT Mode"] .workspace-leaf-content > :is(.nav-files-container, .view-content).node-insert-event,
+body[data-theme="LYT Mode"] .workspace-leaf-content > .view-content > .nav-files-container.node-insert-event {
 	padding: var(--size-4-1) var(--size-4-3) var(--size-4-6) var(--size-4-3);
 }
 
@@ -796,6 +797,7 @@ body[data-theme="Terminal"] .workspace-leaf-content:is([data-type="file-explorer
 }
 
 /* Theme: Ukiyo */
-body[data-theme="Ukiyo"] .workspace-leaf > .workspace-leaf-content[data-type="file-explorer"] > .nav-files-container.node-insert-event {
+body[data-theme="Ukiyo"] .workspace-leaf > .workspace-leaf-content[data-type="file-explorer"] > .nav-files-container.node-insert-event,
+body[data-theme="Ukiyo"] .workspace-leaf > .workspace-leaf-content[data-type="file-explorer"] > .view-content > .nav-files-container.node-insert-event {
 	padding: var(--size-4-1) var(--size-4-3) var(--size-4-6) var(--size-4-3);
 }
