@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-08
+
+Icon Palette is now 1.0. Features and settings are unchanged from 0.5.6, and no action is needed to update.
+
 ## [0.5.6] - 2026-12-07
 
 ### Fixed
