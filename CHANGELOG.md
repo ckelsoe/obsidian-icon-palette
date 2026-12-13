@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Added
+
+- 7 new icons: 3 from Devicon and 4 from Simple Icons (4,459 in all). No icons were removed.
+
+### Changed
+
+- The Docker and Nx icons from Simple Icons use their new logos.
+
 ## [1.0.0] - 2026-12-08
 
 Icon Palette is now 1.0. Features and settings are unchanged from 0.5.6, and no action is needed to update.
